@@ -153,6 +153,17 @@
         href="css/style.css?v=20260912"
     >
 
+    <style>
+        .work-section + .work-section { border-top: 1px solid var(--line); }
+        .work-section > * { min-width: 0; }
+        .work-section .work-content h2 { font-size: min(3.6vw, 4.1rem); }
+        @media (max-width: 950px) {
+            .work-section .work-content h2 { font-size: min(10.3vw, 3.25rem); }
+        }
+        @media (max-width: 600px) {
+            .work-section .mockup-content { padding: clamp(18px, 6vw, 30px); }
+        }
+    </style>
 </head>
 
 
@@ -422,16 +433,14 @@
         <section
             class="work-section"
             id="work"
+            aria-labelledby="jack-home-title"
         >
-
 
             <!-- PROJECT VISUAL -->
 
             <div class="work-image">
 
-
                 <div class="website-mockup">
-
 
                     <!-- BROWSER BAR -->
 
@@ -443,22 +452,18 @@
 
                     </div>
 
-
                     <!-- JACK DUNNE MOCKUP -->
 
                     <div class="mockup-content">
-
 
                         <p class="mockup-logo">
                             JACK DUNNE
                         </p>
 
-
                         <h3>
                             Style that feels<br>
                             effortless.
                         </h3>
-
 
                         <p>
 
@@ -468,7 +473,6 @@
 
                         </p>
 
-
                         <a
                             href="/jack-dunne"
                             class="mockup-button"
@@ -476,72 +480,107 @@
                             Discover Jack Dunne
                         </a>
 
-
                     </div>
-
 
                 </div>
 
-
             </div>
-
-
 
             <!-- PROJECT COPY -->
 
             <div class="work-content">
 
-
                 <p class="section-label">Selected Work · 001</p>
 
-
-                <h2>
-                    JACK DUNNE
-                </h2>
-
+                <h2 id="jack-home-title">JACK DUNNE</h2>
 
                 <p class="work-meta">
                     Web Design · SEO · Digital Strategy
                 </p>
 
-
                 <p>Explore menswear, wedding suits and formal hire before visiting Jack Dunne in Gorey.</p>
 
-
                 <a href="/jack-dunne">
-                    View case study →
+                    View project →
                 </a>
 
+</div>
 
+        </section>
 
-                <!-- NEXT PROJECT -->
+        <section
+            class="work-section"
+            id="room-and-groom"
+            aria-labelledby="room-home-title"
+        >
 
-                <div class="next-project">
+            <!-- PROJECT VISUAL -->
 
+            <div class="work-image">
 
-                    <p class="section-label">
-                        002
-                    </p>
+                <div class="website-mockup">
 
+                    <!-- BROWSER BAR -->
 
-                    <h3>
-                        Room &amp; Groom
-                    </h3>
+                    <div class="mockup-header">
 
+                        <span></span>
+                        <span></span>
+                        <span></span>
 
-                    <p>
-                        A welcoming website for a family-run dog boarding,
-                        daycare and grooming business in Ballygarrett,
-                        Co. Wexford.
-                    </p>
-                    <a href="/work">Explore the project →</a>
+                    </div>
 
+                    <!-- ROOM &amp; GROOM MOCKUP -->
+
+                    <div class="mockup-content room-project-screen">
+
+                        <p class="mockup-logo">
+                            ROOM &amp; GROOM
+                        </p>
+
+                        <h3>
+                            Happy dogs.<br>
+                            Happier people.
+                        </h3>
+
+                        <p>
+
+                            Dog boarding, daycare and grooming in Ballygarrett.
+
+                        </p>
+
+                        <a
+                            href="/work#room-project-title"
+                            class="mockup-button"
+                        >
+                            Discover Room &amp; Groom
+                        </a>
+
+                    </div>
 
                 </div>
 
-
             </div>
 
+            <!-- PROJECT COPY -->
+
+            <div class="work-content">
+
+                <p class="section-label">Selected Work · 002</p>
+
+                <h2 id="room-home-title">ROOM &amp; GROOM</h2>
+
+                <p class="work-meta">
+                    Web Design · SEO · Digital Strategy
+                </p>
+
+                <p>Compare boarding, daycare and grooming options before contacting the family-run team in Ballygarrett, Co. Wexford.</p>
+
+                <a href="/work#room-project-title">
+                    View project →
+                </a>
+
+</div>
 
         </section>
 
