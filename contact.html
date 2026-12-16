@@ -434,6 +434,12 @@
                             Hosting &amp; Maintenance
                         </option>
 
+                        <optgroup label="Monthly website care">
+                            <option value="Essential Care" data-care="essential">Essential care (€29/month)</option>
+                            <option value="Professional Care" data-care="professional">Professional care (€59/month)</option>
+                            <option value="Growth Care" data-care="growth">Growth care (€149/month)</option>
+                        </optgroup>
+
                         <option value="Digital Strategy">
                             Digital Strategy
                         </option>
@@ -587,6 +593,15 @@
 
     <script src="js/main.js?v=20260914"></script>
 
+    <script>
+        (() => {
+            const care = new URLSearchParams(location.search).get('care');
+            const service = document.getElementById('service');
+            if (!care || !service || service.value) return;
+            const plan = Array.from(service.options).find(option => option.dataset.care === care);
+            if (plan) service.value = plan.value;
+        })();
+    </script>
 </body>
 
 </html>

@@ -99,6 +99,29 @@
         href="css/style.css?v=20260912"
     >
 
+    <style>
+        .wh-jump, .wh-compare a { text-decoration: underline; text-underline-offset: .25em; }
+        .wh-jump { display:inline-block; margin: .7rem 1rem 0 0; }
+        .wh-compare { margin-top: 3.5rem; }
+        .wh-compare h3 { font: 500 clamp(2rem,4vw,3rem)/1.15 var(--serif); margin-bottom: 1.5rem; }
+        .wh-scroll { overflow-x:auto; }
+        .wh-scroll table { width:100%; min-width: 640px; border-collapse: separate; border-spacing: 0; table-layout:fixed; }
+        .wh-scroll th, .wh-scroll td { padding: 1rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--line); }
+        .wh-scroll tr > :first-child { position:sticky; left:0; width:20%; background:var(--cream); }
+        .wh-scroll tr > :nth-child(3) { background:#eee8de; }
+        .wh-scroll thead tr th:nth-child(n) { background:var(--black); color:var(--cream); }
+        .wh-scroll thead tr th:nth-child(3) { background:#83492e; }
+        .wh-compare h4 { font:500 1.65rem/1.2 var(--serif); }
+        .wh-compare p { margin-top: .9rem; }
+        #hosting-maintenance .pricing-card { min-height:0; }
+        .pricing-card li::before { content:"•"; }
+        #compare, #hosting-maintenance { scroll-margin-top: 6rem; }
+        @media (max-width:700px) {
+            .wh-scroll th, .wh-scroll td { padding:.85rem .55rem; font-size:.9rem; }
+            .wh-scroll tr > :first-child { width: 6.5rem; box-shadow:1px 0 var(--line); }
+            .wh-compare h3::after { content:"Scroll across to compare →"; display:block; font:500 .9rem/1.5 "DM Sans",sans-serif; margin-top:.75rem; }
+        }
+    </style>
 </head>
 
 
@@ -193,7 +216,9 @@
             <p class="services-hero-intro">From a first website to a complete redesign, we plan, build and support websites for businesses in Gorey, Arklow and across the South East.</p>
 
             <p class="services-hero-price">
-                Website projects from <strong>€750.</strong>
+                Website builds from <strong>€750.</strong> Optional care from <strong>€29 per month.</strong><br>
+                <a class="wh-jump" href="#compare">Compare website packages ↓</a>
+                <a class="wh-jump" href="#hosting-maintenance">See care plans ↓</a>
             </p>
 
         </section>
@@ -216,9 +241,7 @@
 
                 <p>
 
-                    Every project is scoped individually, but these
-                    starting prices give you a realistic idea of the
-                    investment required.
+                    All websites are mobile-friendly and include launch support. Pay 50% to start and 50% on delivery.
 
                 </p>
 
@@ -313,9 +336,7 @@
 
                     <p class="pricing-summary">
 
-                        For businesses that need more structure,
-                        stronger search visibility and a clearer
-                        conversion journey.
+                        For businesses with several services that need their own pages, booking links and analytics.
 
                     </p>
 
@@ -417,6 +438,33 @@
             </div>
 
 
+            <div class="wh-compare" id="compare">
+                <h3 id="compare-title">Compare website packages</h3>
+                <div class="wh-scroll" tabindex="0" role="region" aria-labelledby="compare-title">
+                    <table aria-labelledby="compare-title">
+                        <thead><tr><th scope="col">Website</th><th scope="col">Starter</th><th scope="col">Business</th><th scope="col">Bespoke</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Starting price</th><td>€750</td><td>€1,250</td><td>€1,750</td></tr>
+                            <tr><th scope="row">Pages</th><td>Up to 5 core pages</td><td>Dedicated pages for each key service</td><td>Custom structure agreed with you</td></tr>
+                            <tr><th scope="row">Enquiries</th><td>Contact form</td><td>Enquiry forms and booking links</td><td>Custom booking or enquiry process</td></tr>
+                            <tr><th scope="row">Search visibility</th><td>Basic SEO setup</td><td>On-page SEO for key services</td><td>SEO across a more complex site</td></tr>
+                            <tr><th scope="row">Analytics</th><td>On request</td><td>Setup included</td><td>Agreed around your goals</td></tr>
+                            <tr><th scope="row">Integrations</th><td>Not included</td><td>Links to existing tools</td><td>Custom integrations as quoted</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="pricing-note">
+                    <div><h4>Payment and handover</h4>
+                        <p><strong>50% deposit, 50% on delivery.</strong> For a €1,250 website, that’s €625 to start and €625 on delivery. We agree the full quote before work begins.</p>
+                        <p>You keep ownership of the content you supply. Your quote sets out ownership of the finished site, the files and account access you receive, and any third-party licences.</p>
+                    </div>
+                    <div><h4>Ongoing costs</h4>
+                        <p>Website prices cover the build. You can arrange your own hosting or choose an <a href="#hosting-maintenance">optional care plan</a> with hosting included.</p>
+                        <p>We list any separate charges for domain renewals, email, paid software or other services in your quote so you can budget for the year ahead.</p>
+                    </div>
+                </div>
+            </div>
+
             <div class="pricing-services">
 
                 <article>
@@ -471,25 +519,7 @@
             </div>
 
 
-            <div class="pricing-note">
-
-                <p>
-
-                    All prices are starting prices. Final pricing depends
-                    on project scope, content requirements, functionality
-                    and integrations. A clear quotation is agreed before
-                    work begins.
-
-                </p>
-
-                <p>
-
-                    Website projects are typically billed
-                    <strong>50% upfront and 50% on completion.</strong>
-
-                </p>
-
-            </div>
+            
 
         </section>
 
@@ -767,22 +797,41 @@
 
 
 
-        <section class="service-detail" id="hosting-maintenance">
-            <div class="service-detail-number">04</div>
-            <div class="service-detail-title">
-                <p class="section-label">Hosting &amp; Maintenance</p>
-                <h2>Support after<br>launch.</h2>
+        <section class="pricing-section" id="hosting-maintenance" aria-labelledby="care-heading">
+            <div class="pricing-intro">
+                <p class="eyebrow">Hosting &amp; maintenance</p>
+                <h2 id="care-heading">Monthly website care.</h2>
+                <p>Every plan includes hosting, uptime monitoring and routine website maintenance. Choose how much help you need with content and search visibility. All plans are optional.</p>
             </div>
-            <div class="service-detail-copy">
-                <p>When your prices change or you add a service, you need to know who will update your website. Alan can look after hosting and ongoing changes for you.</p>
-                <p>We agree which updates are included, how to request them and what they cost before you sign up.</p>
-                <h3>Support can include</h3>
-                <ul>
-                    <li>Hosting and domain setup</li>
-                    <li>Changes to text, photos and opening hours</li>
-                    <li>Checks on contact forms and links</li>
-                </ul>
-                <p><a href="/contact">Discuss website support →</a></p>
+            <div class="pricing-grid">
+                <article class="pricing-card">
+                    <p class="pricing-number">01</p>
+                    <h3>Essential</h3>
+                    <p class="pricing-price"><strong>€29</strong> per month</p>
+                    <p class="pricing-summary">For a site that rarely changes.</p>
+                    <ul><li>Hosting, monitoring and maintenance</li><li>Content changes quoted separately</li></ul>
+                    <a class="pricing-link" href="/contact?care=essential">Ask about Essential →</a>
+                </article>
+                <article class="pricing-card">
+                    <p class="pricing-number">02</p>
+                    <h3>Professional</h3>
+                    <p class="pricing-price"><strong>€59</strong> per month</p>
+                    <p class="pricing-summary">For regular changes to prices, photos or opening hours.</p>
+                    <ul><li>Hosting, monitoring and maintenance</li><li>Up to 30 minutes of content edits per month</li></ul>
+                    <a class="pricing-link" href="/contact?care=professional">Ask about Professional →</a>
+                </article>
+                <article class="pricing-card">
+                    <p class="pricing-number">03</p>
+                    <h3>Growth</h3>
+                    <p class="pricing-price"><strong>€149</strong> per month</p>
+                    <p class="pricing-summary">For businesses that want to track search performance and act on it.</p>
+                    <ul><li>Hosting, monitoring and maintenance</li><li>Up to 60 minutes of content edits per month</li><li>Monthly SEO review and performance report</li></ul>
+                    <a class="pricing-link" href="/contact?care=growth">Ask about Growth →</a>
+                </article>
+            </div>
+            <div class="pricing-note">
+                <p><strong>What counts as an edit?</strong> Updating existing text, swapping photos or changing prices. The allowance is the total editing time per month, not per request.</p>
+                <p><strong>Need more time?</strong> We quote for extra edits, new pages, features and SEO work beyond the review before doing the work.</p>
             </div>
         </section>
 
