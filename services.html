@@ -116,10 +116,22 @@
         #hosting-maintenance .pricing-card { min-height:0; }
         .pricing-card li::before { content:"•"; }
         #compare, #hosting-maintenance { scroll-margin-top: 6rem; }
-        @media (max-width:700px) {
-            .wh-scroll th, .wh-scroll td { padding:.85rem .55rem; font-size:.9rem; }
-            .wh-scroll tr > :first-child { width: 6.5rem; box-shadow:1px 0 var(--line); }
-            .wh-compare h3::after { content:"Scroll across to compare →"; display:block; font:500 .9rem/1.5 "DM Sans",sans-serif; margin-top:.75rem; }
+        .wh-packages { display:none; }
+        @media (max-width:800px) {
+            .wh-scroll { display:none; }
+            .wh-packages { display:block; }
+            .wh-packages details { background:var(--cream-light); border:1px solid var(--line); margin-bottom:.8rem; }
+            .wh-packages summary { cursor:pointer; display:flex; flex-wrap:wrap; align-items:center; gap:.65rem; padding:1rem; list-style:none; }
+            .wh-packages summary::-webkit-details-marker { display:none; }
+            .wh-packages summary span { font:500 1.4rem/1.25 var(--serif); margin-right:auto; }
+            .wh-packages summary b { font-size:.9rem; }
+            .wh-packages summary small { display:block; margin-top:.3rem; font:600 .72rem/1.4 var(--sans); color:#83492e; }
+            .wh-packages summary::after { content:"+"; font-size:1.35rem; }
+            .wh-packages details[open] summary { background:#eee8de; }
+            .wh-packages details[open] summary::after { content:"−"; }
+            .wh-packages dl > div { display:grid; grid-template-columns: 2fr 3fr; gap:.8rem; padding:.85rem 0; margin:0 1rem; border-bottom:1px solid var(--line); font-size:.94rem; overflow-wrap:anywhere; }
+            .wh-packages dt { font-weight:600; }
+            .wh-packages a { display:inline-block; padding:1rem; }
         }
     </style>
 </head>
@@ -440,6 +452,41 @@
 
             <div class="wh-compare" id="compare">
                 <h3 id="compare-title">Compare website packages</h3>
+                <div class="wh-packages">
+                    <details>
+                        <summary><span>Starter</span><b>From €750</b></summary>
+                        <dl>
+                            <div><dt>Pages</dt><dd>Up to 5 core pages</dd></div>
+                            <div><dt>Enquiries</dt><dd>Contact form</dd></div>
+                            <div><dt>Search visibility</dt><dd>Basic SEO setup</dd></div>
+                            <div><dt>Analytics</dt><dd>On request</dd></div>
+                            <div><dt>Integrations</dt><dd>Not included</dd></div>
+                        </dl>
+                        <a href="/contact">Discuss Starter →</a>
+                    </details>
+                    <details open>
+                        <summary><span>Business<small>Recommended</small></span><b>From €1,250</b></summary>
+                        <dl>
+                            <div><dt>Pages</dt><dd>Dedicated pages for each key service</dd></div>
+                            <div><dt>Enquiries</dt><dd>Enquiry forms and booking links</dd></div>
+                            <div><dt>Search visibility</dt><dd>On-page SEO for key services</dd></div>
+                            <div><dt>Analytics</dt><dd>Setup included</dd></div>
+                            <div><dt>Integrations</dt><dd>Links to existing tools</dd></div>
+                        </dl>
+                        <a href="/contact">Discuss Business →</a>
+                    </details>
+                    <details>
+                        <summary><span>Bespoke</span><b>From €1,750</b></summary>
+                        <dl>
+                            <div><dt>Pages</dt><dd>Custom structure agreed with you</dd></div>
+                            <div><dt>Enquiries</dt><dd>Custom booking or enquiry process</dd></div>
+                            <div><dt>Search visibility</dt><dd>SEO across a more complex site</dd></div>
+                            <div><dt>Analytics</dt><dd>Agreed around your goals</dd></div>
+                            <div><dt>Integrations</dt><dd>Custom integrations as quoted</dd></div>
+                        </dl>
+                        <a href="/contact">Discuss Bespoke →</a>
+                    </details>
+                </div>
                 <div class="wh-scroll" tabindex="0" role="region" aria-labelledby="compare-title">
                     <table aria-labelledby="compare-title">
                         <thead><tr><th scope="col">Website</th><th scope="col">Starter</th><th scope="col">Business</th><th scope="col">Bespoke</th></tr></thead>

@@ -19,7 +19,20 @@ const projectForm = document.querySelector("#project-form");
 if (projectForm) {
     const formStatus = document.querySelector("#form-status");
     const submitButton = projectForm.querySelector('button[type="submit"]');
-    const defaultButtonText = "Send project enquiry →";
+    function confirmation(data) {
+        const name = String(data.get("name") || "").trim().split(/\s+/)[0];
+        const thanks = name ? "Thanks, " + name + "." : "Thank you.";
+        const service = data.get("service");
+        if (service === "Complimentary website review") {
+            return thanks + " We’ve received your request for a complimentary website review. Alan will spend 15 minutes reviewing your site and aims to email you practical recommendations within 3 working days.";
+        }
+        const topic = service && service !== "Not sure yet" ? " about " + service : "";
+        return thanks + " We’ve received your enquiry" + topic + ". Alan will reply by email with a suggested next step.";
+    }
+
+    projectForm.addEventListener("input", () => {
+        if (!submitButton.disabled) setFormStatus("", "");
+    });
 
     const setFormStatus = (message, state) => {
         formStatus.textContent = message;
@@ -38,6 +51,9 @@ if (projectForm) {
             return;
         }
 
+        if (submitButton.disabled) return;
+        const defaultButtonText = submitButton.textContent;
+        const data = new FormData(projectForm);
         submitButton.disabled = true;
         submitButton.textContent = "Sending enquiry…";
         projectForm.setAttribute("aria-busy", "true");
@@ -46,7 +62,7 @@ if (projectForm) {
         try {
             const response = await fetch(projectForm.action, {
                 method: "POST",
-                body: new FormData(projectForm),
+                body: data,
                 headers: {
                     Accept: "application/json"
                 }
@@ -57,14 +73,11 @@ if (projectForm) {
             }
 
             projectForm.reset();
-            setFormStatus(
-                "Thanks — your enquiry has been sent. We’ll be in touch shortly.",
-                "success"
-            );
+            setFormStatus(confirmation(data), "success");
             formStatus.focus();
         } catch (error) {
             setFormStatus(
-                "We couldn’t send the form. Please email alanwhelan1978@gmail.com instead.",
+                "We couldn’t send the form. Please email alan@whelhaus.ie instead.",
                 "error"
             );
             formStatus.focus();

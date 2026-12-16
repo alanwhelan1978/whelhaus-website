@@ -99,6 +99,11 @@
         href="css/style.css?v=20260914"
     >
 
+    <style>
+        #form-status { overflow-wrap:anywhere; scroll-margin-block:6rem; }
+        #form-status:is(.is-success,.is-error) { padding:1.2rem; background:#282522; border-left:3px solid currentColor; }
+        #form-status:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+    </style>
 </head>
 
 
@@ -592,7 +597,7 @@
 </footer>
 
 
-    <script src="js/main.js?v=20260914"></script>
+    <script src="js/main.js?v=20261216-confirm"></script>
 
     <script>
         (() => {
@@ -609,7 +614,7 @@
             const fields = [
                 [intro.querySelector('.section-label'), 'Complimentary website review'],
                 [intro.querySelector('h2'), 'What’s your website address?'],
-                [intro.querySelector('p:last-of-type'), 'Alan will spend 15 minutes reviewing design, mobile usability, basic search visibility and the steps to make an enquiry. You’ll receive practical suggestions by email. For detailed keyword and technical analysis, the full SEO audit starts at €250.'],
+                [intro.querySelector('p:last-of-type'), 'Alan will spend 15 minutes reviewing design, mobile usability, basic search visibility and the steps to make an enquiry. He aims to email you practical suggestions within 3 working days. For detailed keyword and technical analysis, the full SEO audit starts at €250.'],
                 [form.querySelector('label[for="website"]'), 'Website address (required)'],
                 [form.querySelector('label[for="message"]'), 'What would you like to improve? (optional)'],
                 [form.querySelector('button[type="submit"]'), 'Request my free review →']
