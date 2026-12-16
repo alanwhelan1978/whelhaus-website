@@ -275,7 +275,7 @@
              PROJECT FORM
         ================================================== -->
 
-        <section class="project-form-section">
+        <section class="project-form-section" id="enquiry" style="scroll-margin-top:4rem">
 
             <div class="project-form-intro">
 
@@ -418,6 +418,7 @@
                             Select a service
                         </option>
 
+                        <option value="Complimentary website review">Complimentary website review</option>
                         <option value="Web Design">
                             Web Design
                         </option>
@@ -595,11 +596,41 @@
 
     <script>
         (() => {
-            const care = new URLSearchParams(location.search).get('care');
+            const params = new URLSearchParams(location.search);
             const service = document.getElementById('service');
-            if (!care || !service || service.value) return;
-            const plan = Array.from(service.options).find(option => option.dataset.care === care);
-            if (plan) service.value = plan.value;
+            const form = service.form;
+            const review = 'Complimentary website review';
+            const plan = Array.from(service.options).find(option => option.dataset.care === params.get('care'));
+            if (!service.value) {
+                if (params.get('review') === 'website') service.value = review;
+                else if (plan) service.value = plan.value;
+            }
+            const intro = document.querySelector('.project-form-intro');
+            const fields = [
+                [intro.querySelector('.section-label'), 'Complimentary website review'],
+                [intro.querySelector('h2'), 'What’s your website address?'],
+                [intro.querySelector('p:last-of-type'), 'Alan will spend 15 minutes reviewing design, mobile usability, basic search visibility and the steps to make an enquiry. You’ll receive practical suggestions by email. For detailed keyword and technical analysis, the full SEO audit starts at €250.'],
+                [form.querySelector('label[for="website"]'), 'Website address (required)'],
+                [form.querySelector('label[for="message"]'), 'What would you like to improve? (optional)'],
+                [form.querySelector('button[type="submit"]'), 'Request my free review →']
+            ].map(([node, label]) => [node, label, node.innerHTML]);
+            const subject = form.querySelector('[name="_subject"]');
+            const originalSubject = subject.value;
+            function updateEnquiry() {
+                const active = service.value === review;
+                form.elements.website.required = active;
+                form.elements.website.pattern = active ? '.*\\S.*' : '.*';
+                form.elements.message.required = !active;
+                subject.value = active ? 'WHELHAUS: complimentary website review' : originalSubject;
+                for (const [node, label, original] of fields) {
+                    if (active) node.textContent = label;
+                    else node.innerHTML = original;
+                }
+            }
+            service.addEventListener('change', updateEnquiry);
+            form.addEventListener('reset', () => setTimeout(updateEnquiry, 0));
+            window.addEventListener('pageshow', updateEnquiry);
+            updateEnquiry();
         })();
     </script>
 </body>
