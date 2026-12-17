@@ -96,7 +96,7 @@
 
     <link
         rel="stylesheet"
-        href="css/style.css?v=20260914"
+        href="css/style.css?v=20261217ux"
     >
 
     <style>
@@ -124,8 +124,8 @@
 </a>
 
 
-        <button
-            class="menu-toggle"
+        <a class="ux-chat" href="https://wa.me/353879337974" aria-label="Message Alan on WhatsApp">WhatsApp</a>
+        <button aria-controls="site-nav" class="menu-toggle"
             type="button"
             aria-label="Open navigation"
             aria-expanded="false"
@@ -134,35 +134,13 @@
         </button>
 
 
-        <nav
-            class="main-nav"
-            aria-label="Main navigation"
-        >
-
-            <a href="/work">
-                Work
-            </a>
-
-            <a href="/services">
-                Services
-            </a>
-
-            <a href="/studio">
-                Studio
-            </a>
-
+        <nav class="main-nav" id="site-nav" aria-label="Main navigation">
+            <a href="/services">Services</a>
+            <a href="/work">Work</a>
+            <a href="/pricing">Pricing</a>
+            <a href="/studio">About</a>
             <a href="/voucher-manager">Voucher Manager</a>
-            <a href="/contact">
-                Contact
-            </a>
-
-            <a
-                href="/contact"
-                class="nav-button"
-            >
-                Start a project →
-            </a>
-
+            <a href="/contact#enquiry" aria-current="page" class="nav-button">Enquire →</a>
         </nav>
 
     </header>
@@ -174,12 +152,6 @@
     ====================================================== -->
 
     <main>
-
-
-        <!-- =================================================
-             CONTACT HERO
-        ================================================== -->
-
         <section class="contact-hero">
 
             <div>
@@ -211,76 +183,7 @@
 
         </section>
 
-
-
-        <!-- =================================================
-             CONTACT OPTIONS
-        ================================================== -->
-
-        <section class="contact-options">
-
-
-            <article>
-
-                <p class="section-label">
-                    Email
-                </p>
-
-                <h2>
-                    Prefer email?
-                </h2>
-
-                <p>Email Alan about a website, SEO, ongoing support or Voucher Manager.</p>
-
-                <a
-                    href="mailto:alan@whelhaus.ie"
-                    class="text-link"
-                >
-                    alan@whelhaus.ie →
-                </a>
-
-            </article>
-
-
-
-            <article>
-
-                <p class="section-label">
-                    WhatsApp
-                </p>
-
-                <h2>
-                    Want to talk first?
-                </h2>
-
-                <p>
-
-                    If it's easier, start the conversation on WhatsApp.
-
-                </p>
-
-                <a
-                    href="https://wa.me/353879337974"
-                    class="text-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Message WHELHAUS on WhatsApp"
-                >
-                    Message WHELHAUS →
-                </a>
-
-            </article>
-
-
-        </section>
-
-
-
-        <!-- =================================================
-             PROJECT FORM
-        ================================================== -->
-
-        <section class="project-form-section" id="enquiry" style="scroll-margin-top:4rem">
+        <section class="project-form-section" id="enquiry">
 
             <div class="project-form-intro">
 
@@ -337,6 +240,64 @@
                 </div>
 
 
+                <div class="form-group form-group-full">
+
+                    <label for="service">
+                        What do you need help with?
+                    </label>
+
+                    <select
+                        id="service"
+                        name="service"
+                    >
+
+                        <option value="">
+                            Select a service
+                        </option>
+
+                        <option value="Complimentary website review">Complimentary website review</option>
+                        <optgroup label="Website packages">
+                            <option data-package="starter" value="Starter Website">Starter Website (from €750)</option>
+                            <option data-package="business" value="Business Website">Business Website (from €1,250)</option>
+                            <option data-package="bespoke" value="Bespoke Website">Bespoke Website (from €1,750)</option>
+                        </optgroup>
+                        <option data-package="audit" value="SEO Audit">SEO Audit (from €250)</option>
+                        <option data-package="strategy" value="Digital Strategy Review">Digital Strategy Review (from €300)</option>
+                        <option value="Web Design">
+                            Web Design
+                        </option>
+
+                        <option value="Website Redesign">
+                            Website Redesign
+                        </option>
+
+                        <option value="SEO">
+                            SEO
+                        </option>
+
+                        <option value="Hosting &amp; Maintenance">
+                            Hosting &amp; Maintenance
+                        </option>
+
+                        <optgroup label="Monthly website care">
+                            <option value="Essential Care" data-care="essential">Essential care (€29/month)</option>
+                            <option value="Professional Care" data-care="professional">Professional care (€59/month)</option>
+                            <option value="Growth Care" data-care="growth">Growth care (€149/month)</option>
+                        </optgroup>
+
+                        <option value="Digital Strategy">
+                            Digital Strategy
+                        </option>
+
+                        <option data-package="voucher" value="Voucher Manager">Voucher Manager</option>
+
+                        <option value="Not sure yet">
+                            Not sure yet
+                        </option>
+
+                    </select>
+
+                </div>
                 <div class="form-group">
 
                     <label for="name">
@@ -408,59 +369,15 @@
                 </div>
 
 
-                <div class="form-group form-group-full">
-
-                    <label for="service">
-                        What do you need help with?
-                    </label>
-
-                    <select
-                        id="service"
-                        name="service"
-                    >
-
-                        <option value="">
-                            Select a service
-                        </option>
-
-                        <option value="Complimentary website review">Complimentary website review</option>
-                        <option value="Web Design">
-                            Web Design
-                        </option>
-
-                        <option value="Website Redesign">
-                            Website Redesign
-                        </option>
-
-                        <option value="SEO">
-                            SEO
-                        </option>
-
-                        <option value="Hosting &amp; Maintenance">
-                            Hosting &amp; Maintenance
-                        </option>
-
-                        <optgroup label="Monthly website care">
-                            <option value="Essential Care" data-care="essential">Essential care (€29/month)</option>
-                            <option value="Professional Care" data-care="professional">Professional care (€59/month)</option>
-                            <option value="Growth Care" data-care="growth">Growth care (€149/month)</option>
-                        </optgroup>
-
-                        <option value="Digital Strategy">
-                            Digital Strategy
-                        </option>
-
-                        <option value="Voucher Manager">Voucher Manager</option>
-
-                        <option value="Not sure yet">
-                            Not sure yet
-                        </option>
-
-                    </select>
-
-                </div>
+                
 
 
+                <fieldset class="form-group-full voucher-questions" hidden disabled>
+                    <legend>About your vouchers (optional)</legend>
+                    <div class="form-group"><label for="sector">What type of business do you run?</label><input id="sector" name="business_type" maxlength="120"></div>
+                    <div class="form-group"><label for="till">Which till system do you use?</label><input id="till" name="till_system" maxlength="120"></div>
+                    <div class="form-group"><label for="current">How do you manage vouchers today?</label><input id="current" name="voucher_process" maxlength="300"></div>
+                </fieldset>
                 <div class="form-group form-group-full">
 
                     <label for="message">
@@ -514,11 +431,62 @@
 
         </section>
 
+        <section class="contact-options">
 
 
-        <!-- =================================================
-             EXPECTATION SETTING
-        ================================================== -->
+            <article>
+
+                <p class="section-label">
+                    Email
+                </p>
+
+                <h2>
+                    Prefer email?
+                </h2>
+
+                <p>Email Alan about a website, SEO, ongoing support or Voucher Manager.</p>
+
+                <a
+                    href="mailto:alan@whelhaus.ie"
+                    class="text-link"
+                >
+                    alan@whelhaus.ie →
+                </a>
+
+            </article>
+
+
+
+            <article>
+
+                <p class="section-label">
+                    WhatsApp
+                </p>
+
+                <h2>
+                    Want to talk first?
+                </h2>
+
+                <p>
+
+                    If it's easier, start the conversation on WhatsApp.
+
+                </p>
+
+                <a
+                    href="https://wa.me/353879337974"
+                    class="text-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Message WHELHAUS on WhatsApp"
+                >
+                    Message WHELHAUS →
+                </a>
+
+            </article>
+
+
+        </section>
 
         <section class="contact-note">
 
@@ -539,13 +507,11 @@
 
                 <p>If a call would help, you can arrange a time together. Before work starts, you’ll agree what’s included, the cost and the timeline.</p>
 
-                <p>Browse <a href="/services">services and prices</a> or <a href="/work">see completed projects</a>.</p>
+                <p>Browse <a href="/pricing">services and prices</a> or <a href="/work">see completed projects</a>.</p>
 
             </div>
 
         </section>
-
-
     </main>
 
 
@@ -577,16 +543,14 @@
     </div>
 
 
-    <nav
-        class="footer-nav"
-        aria-label="Footer navigation"
-    >
-        <a href="/work">Work</a>
-        <a href="/services">Services</a>
-        <a href="/studio">Studio</a>
-        <a href="/voucher-manager">Voucher Manager</a>
-            <a href="/contact">Contact</a>
-    </nav>
+    <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="/services">Services</a>
+            <a href="/work">Work</a>
+            <a href="/pricing">Pricing</a>
+            <a href="/studio">About</a>
+            <a href="/voucher-manager">Voucher Manager</a>
+            <a href="/contact" aria-current="page">Contact</a>
+        </nav>
 
 
     <div class="footer-legal">
@@ -597,7 +561,7 @@
 </footer>
 
 
-    <script src="js/main.js?v=20261216-confirm"></script>
+    <script src="js/main.js?v=20261217ux"></script>
 
     <script>
         (() => {
@@ -605,7 +569,9 @@
             const service = document.getElementById('service');
             const form = service.form;
             const review = 'Complimentary website review';
-            const plan = Array.from(service.options).find(option => option.dataset.care === params.get('care'));
+            const plan = Array.from(service.options).find(option =>
+                option.dataset.care === params.get('care') || option.dataset.package === params.get('package'));
+            const voucherFields = form.querySelector('.voucher-questions');
             if (!service.value) {
                 if (params.get('review') === 'website') service.value = review;
                 else if (plan) service.value = plan.value;
@@ -623,13 +589,25 @@
             const originalSubject = subject.value;
             function updateEnquiry() {
                 const active = service.value === review;
+                const voucher = service.value === 'Voucher Manager';
+                voucherFields.hidden = voucherFields.disabled = !voucher;
                 form.elements.website.required = active;
                 form.elements.website.pattern = active ? '.*\\S.*' : '.*';
-                form.elements.message.required = !active;
+                form.elements.message.required = !active && !voucher;
                 subject.value = active ? 'WHELHAUS: complimentary website review' : originalSubject;
                 for (const [node, label, original] of fields) {
                     if (active) node.textContent = label;
                     else node.innerHTML = original;
+                }
+                if (voucher) {
+                    intro.querySelector('h2').textContent = 'Discuss Voucher Manager.';
+                    intro.querySelector('p:last-of-type').textContent = 'Tell Alan how you handle vouchers. He’ll check what’s possible with your till and discuss the next steps with you.';
+                    form.querySelector('label[for="message"]').textContent = 'Anything else? (optional)';
+                    subject.value = 'WHELHAUS: Voucher Manager enquiry';
+                } else if (!active && service.value && service.value !== 'Not sure yet') {
+                    intro.querySelector('h2').textContent = service.value;
+                    intro.querySelector('p:last-of-type').textContent = 'Tell Alan what you need and when. He’ll reply with a suggested next step and confirm costs before any work begins.';
+                    subject.value = 'WHELHAUS: ' + service.value;
                 }
             }
             service.addEventListener('change', updateEnquiry);

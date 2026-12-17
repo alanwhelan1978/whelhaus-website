@@ -2,6 +2,24 @@ const menuButton = document.querySelector(".menu-toggle");
 const navigation = document.querySelector(".main-nav");
 
 if (menuButton && navigation) {
+    const closeNavigation = () => {
+        navigation.classList.remove("active");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Open navigation");
+    };
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape" && navigation.classList.contains("active")) {
+            closeNavigation();
+            menuButton.focus();
+        }
+    });
+    document.addEventListener("click", event => {
+        if (!menuButton.contains(event.target)) closeNavigation();
+    });
+    document.addEventListener("focusin", event => {
+        if (!navigation.contains(event.target) && event.target !== menuButton) closeNavigation();
+    });
+    window.matchMedia("(max-width: 950px)").addEventListener("change", closeNavigation);
     menuButton.addEventListener("click", () => {
         const isOpen = navigation.classList.toggle("active");
 

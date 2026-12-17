@@ -150,20 +150,10 @@
 
     <link
         rel="stylesheet"
-        href="css/style.css?v=20260912"
+        href="css/style.css?v=20261217ux"
     >
 
-    <style>
-        .work-section + .work-section { border-top: 1px solid var(--line); }
-        .work-section > * { min-width: 0; }
-        .work-section .work-content h2 { font-size: min(3.6vw, 4.1rem); }
-        @media (max-width: 950px) {
-            .work-section .work-content h2 { font-size: min(10.3vw, 3.25rem); }
-        }
-        @media (max-width: 600px) {
-            .work-section .mockup-content { padding: clamp(18px, 6vw, 30px); }
-        }
-    </style>
+    
 </head>
 
 
@@ -185,8 +175,8 @@
 </a>
 
 
-        <button
-            class="menu-toggle"
+        <a class="ux-chat" href="https://wa.me/353879337974" aria-label="Message Alan on WhatsApp">WhatsApp</a>
+        <button aria-controls="site-nav" class="menu-toggle"
             type="button"
             aria-label="Open navigation"
             aria-expanded="false"
@@ -195,36 +185,13 @@
         </button>
 
 
-        <nav
-            class="main-nav"
-            aria-label="Main navigation"
-        >
-
-            <a href="/work">
-                Work
-            </a>
-
-            <a href="/services">
-                Services
-            </a>
-
-            <a href="/studio">
-                Studio
-            </a>
-
+        <nav class="main-nav" id="site-nav" aria-label="Main navigation">
+            <a href="/services">Services</a>
+            <a href="/work">Work</a>
+            <a href="/pricing">Pricing</a>
+            <a href="/studio">About</a>
             <a href="/voucher-manager">Voucher Manager</a>
-
-            <a href="/contact">
-                Contact
-            </a>
-
-            <a
-                href="/contact"
-                class="nav-button"
-            >
-                Start a project →
-            </a>
-
+            <a href="/contact#enquiry" class="nav-button">Enquire →</a>
         </nav>
 
     </header>
@@ -236,12 +203,6 @@
     ====================================================== -->
 
     <main>
-
-
-        <!-- =================================================
-             HERO
-        ================================================== -->
-
         <section class="hero">
 
 
@@ -263,7 +224,7 @@
 
 
                 <a
-                    href="/contact"
+                    href="/contact#enquiry"
                     class="primary-button"
                 >
                     Start a project →
@@ -312,11 +273,7 @@
 
         </section>
 
-
-
-        <!-- =================================================
-             SERVICES
-        ================================================== -->
+        <ul class="ux-proof" aria-label="Studio at a glance"><li>25 years in hospitality &amp; sales</li><li>Based in Arklow</li><li><a href="/pricing">Websites from €750</a></li><li>Work directly with Alan</li></ul>
 
         <section
             class="services"
@@ -348,7 +305,7 @@
                 <p>Mobile-friendly websites from €750, with optional care from €29 per month.</p>
 
 
-                <a href="/services#compare">
+                <a href="/pricing#compare">
                     Compare packages →
                 </a>
 
@@ -424,71 +381,7 @@
 
         </section>
 
-
-
-        <!-- =================================================
-             SELECTED WORK
-        ================================================== -->
-
-        <section
-            class="work-section"
-            id="work"
-            aria-labelledby="jack-home-title"
-        >
-
-            <!-- PROJECT VISUAL -->
-
-            <div class="work-image">
-
-                <div class="website-mockup">
-
-                    <!-- BROWSER BAR -->
-
-                    <div class="mockup-header">
-
-                        <span></span>
-                        <span></span>
-                        <span></span>
-
-                    </div>
-
-                    <!-- JACK DUNNE MOCKUP -->
-
-                    <div class="mockup-content">
-
-                        <p class="mockup-logo">
-                            JACK DUNNE
-                        </p>
-
-                        <h3>
-                            Style that feels<br>
-                            effortless.
-                        </h3>
-
-                        <p>
-
-                            Contemporary menswear.
-                            Personal service.
-                            Everyday confidence.
-
-                        </p>
-
-                        <a
-                            href="/jack-dunne"
-                            class="mockup-button"
-                        >
-                            Discover Jack Dunne
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- PROJECT COPY -->
-
-            <div class="work-content">
+        <section id="work" class="ux-showcase" aria-label="Selected work"><article><a class="ux-preview" href="/jack-dunne"><span class="ux-frame"><img src="/images/jack-dunne-homepage.jpg" alt="Jack Dunne Menswear homepage" width="1348" height="926" loading="lazy"></span></a><div class="work-content">
 
                 <p class="section-label">Selected Work · 001</p>
 
@@ -501,70 +394,13 @@
                 <p>Explore menswear, wedding suits and formal hire before visiting Jack Dunne in Gorey.</p>
 
                 <a href="/jack-dunne">
-                    View project →
+                    View case study →
                 </a>
 
 </div>
 
-        </section>
-
-        <section
-            class="work-section"
-            id="room-and-groom"
-            aria-labelledby="room-home-title"
-        >
-
-            <!-- PROJECT VISUAL -->
-
-            <div class="work-image">
-
-                <div class="website-mockup">
-
-                    <!-- BROWSER BAR -->
-
-                    <div class="mockup-header">
-
-                        <span></span>
-                        <span></span>
-                        <span></span>
-
-                    </div>
-
-                    <!-- ROOM &amp; GROOM MOCKUP -->
-
-                    <div class="mockup-content room-project-screen">
-
-                        <p class="mockup-logo">
-                            ROOM &amp; GROOM
-                        </p>
-
-                        <h3>
-                            Happy dogs.<br>
-                            Happier people.
-                        </h3>
-
-                        <p>
-
-                            Dog boarding, daycare and grooming in Ballygarrett.
-
-                        </p>
-
-                        <a
-                            href="/work#room-project-title"
-                            class="mockup-button"
-                        >
-                            Discover Room &amp; Groom
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- PROJECT COPY -->
-
-            <div class="work-content">
+        </article>
+<article id="room-and-groom"><a class="ux-preview" href="/room-and-groom"><span class="ux-frame"><img src="/images/room-and-groom-homepage.jpg" alt="Room &amp; Groom homepage" width="1348" height="926" loading="lazy"></span></a><div class="work-content">
 
                 <p class="section-label">Selected Work · 002</p>
 
@@ -576,91 +412,13 @@
 
                 <p>Compare boarding, daycare and grooming options before contacting the family-run team in Ballygarrett, Co. Wexford.</p>
 
-                <a href="/work#room-project-title">
-                    View project →
+                <a href="/room-and-groom">
+                    View case study →
                 </a>
 
 </div>
 
-        </section>
-
-
-
-
-        <!-- =================================================
-             VOUCHER MANAGER
-        ================================================== -->
-
-        <section
-            class="pricing-section"
-            id="voucher-manager-feature"
-            aria-labelledby="voucher-manager-heading"
-        >
-            <div class="pricing-intro">
-                <p class="eyebrow">WHELHAUS Voucher Manager</p>
-
-                <h2 id="voucher-manager-heading">
-                    Sell, track and redeem vouchers<br>
-                    without the spreadsheet.
-                </h2>
-
-                <p>
-                    A branded voucher management system for independent
-                    retailers, salons, hotels and service businesses.
-                </p>
-
-                <p>
-                    <a href="/voucher-manager">
-                        Explore Voucher Manager →
-                    </a>
-                </p>
-            </div>
-
-            <div class="pricing-services">
-                <article>
-                    <h3>One central dashboard</h3>
-                    <p>
-                        Designed to bring voucher sales, redemptions,
-                        balances and reporting into one clear system.
-                    </p>
-                </article>
-
-                <article>
-                    <h3>Built around your business</h3>
-                    <p>
-                        A practical branded solution shaped around
-                        how your team sells and redeems vouchers.
-                    </p>
-                </article>
-            </div>
-        </section>
-
-
-
-        <!-- LOCAL WEB DESIGN -->
-        <section class="pricing-section" aria-labelledby="local-web-design-heading">
-            <div class="pricing-intro">
-                <p class="eyebrow">Local web design</p>
-                <h2 id="local-web-design-heading">Websites for businesses<br>in Arklow and Gorey.</h2>
-                <p>Based in the South East, WHELHAUS creates clear, mobile-friendly websites and practical SEO foundations for local businesses. Explore how we can help in your area.</p>
-            </div>
-            <div class="pricing-services">
-                <article>
-                    <h3>Web Design Arklow</h3>
-                    <p>Website design, redesigns and SEO for businesses in Arklow and across County Wicklow.</p>
-                    <p><a href="/web-design-arklow">Explore web design in Arklow →</a></p>
-                </article>
-                <article>
-                    <h3>Web Design Gorey</h3>
-                    <p>See how we brought a Gorey menswear shop online, from formal hire to store information.</p>
-                    <p><a href="/web-design-gorey">Explore web design in Gorey →</a></p>
-                </article>
-            </div>
-        </section>
-
-        <!-- =================================================
-             WHELHAUS APPROACH
-        ================================================== -->
+        </article></section>
 
         <section
             class="approach"
@@ -701,11 +459,9 @@
 
         </section>
 
+        <section class="ux-detail" id="voucher-manager-feature"><div><p class="section-label">WHELHAUS Voucher Manager</p><h2>Gift vouchers without the spreadsheet.</h2></div><div><p>Explore branded online voucher sales, in-store redemption and balance tracking for your shop, salon or hotel.</p><a class="ux-link" href="/voucher-manager">Explore Voucher Manager →</a></div></section>
 
-
-        <!-- =================================================
-             CONTACT CTA
-        ================================================== -->
+        <section class="ux-local" aria-labelledby="local-web-design-heading"><h2 id="local-web-design-heading">Local web design</h2><a href="/web-design-arklow">Web design in Arklow →</a><a href="/web-design-gorey">Web design in Gorey →</a></section>
 
         <section class="contact" id="contact">
             <p class="section-label" id="website-review" style="scroll-margin-top:7rem">Complimentary website review</p>
@@ -713,10 +469,8 @@
             <p>Send Alan your website address. He’ll spend 15 minutes checking the design, mobile experience, basic search visibility and how easy it is to make an enquiry.</p>
             <p>Alan aims to email you practical suggestions within 3 working days. No charge or obligation.</p>
             <a href="/contact?review=website#enquiry" class="primary-button">Request my free review →</a>
-            <p>Starting from scratch? <a class="pricing-link" style="padding-top:0" href="/contact">Discuss a new website →</a></p>
+            <p>Starting from scratch? <a class="pricing-link" style="padding-top:0" href="/contact#enquiry">Discuss a new website →</a></p>
         </section>
-
-
     </main>
 
 
@@ -748,16 +502,14 @@
     </div>
 
 
-    <nav
-        class="footer-nav"
-        aria-label="Footer navigation"
-    >
-        <a href="/work">Work</a>
-        <a href="/services">Services</a>
-        <a href="/studio">Studio</a>
-        <a href="/voucher-manager">Voucher Manager</a>
+    <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="/services">Services</a>
+            <a href="/work">Work</a>
+            <a href="/pricing">Pricing</a>
+            <a href="/studio">About</a>
+            <a href="/voucher-manager">Voucher Manager</a>
             <a href="/contact">Contact</a>
-    </nav>
+        </nav>
 
 
     <div class="footer-legal">
@@ -772,7 +524,7 @@
          JAVASCRIPT
     ====================================================== -->
 
-    <script src="js/main.js"></script>
+    <script src="js/main.js?v=20261217ux"></script>
 
 
 </body>

@@ -37,7 +37,7 @@
     >
 
     <link rel="icon" type="image/png" href="images/whelhaus-favicon.png">
-    <link rel="stylesheet" href="css/style.css?v=20261104">
+    <link rel="stylesheet" href="css/style.css?v=20261217ux">
 
     <script type="application/ld+json">
     {
@@ -92,8 +92,8 @@
             >
         </a>
 
-        <button
-            class="menu-toggle"
+        <a class="ux-chat" href="https://wa.me/353879337974" aria-label="Message Alan on WhatsApp">WhatsApp</a>
+        <button aria-controls="site-nav" class="menu-toggle"
             type="button"
             aria-label="Open navigation"
             aria-expanded="false"
@@ -101,13 +101,13 @@
             Menu
         </button>
 
-        <nav class="main-nav" aria-label="Main navigation">
-            <a href="/work" aria-current="page">Work</a>
+        <nav class="main-nav" id="site-nav" aria-label="Main navigation">
             <a href="/services">Services</a>
-            <a href="/studio">Studio</a>
+            <a href="/work" aria-current="page">Work</a>
+            <a href="/pricing">Pricing</a>
+            <a href="/studio">About</a>
             <a href="/voucher-manager">Voucher Manager</a>
-            <a href="/contact">Contact</a>
-            <a href="/contact" class="nav-button">Start a project →</a>
+            <a href="/contact#enquiry" class="nav-button">Enquire →</a>
         </nav>
     </header>
 
@@ -120,37 +120,8 @@
             <p class="work-hero-intro">See how a menswear shop in Gorey and a dog care business in Ballygarrett help customers plan a visit or make an enquiry.</p>
         </section>
 
-        <ul class="work-proof-strip" aria-label="Portfolio summary">
-            <li><strong>Retail</strong> <span>Menswear and formal hire</span></li>
-            <li><strong>Pet care</strong> <span>Boarding, daycare and grooming</span></li>
-            <li>
-                <strong>Responsive</strong>
-                <span>Built for every screen</span>
-            </li>
-            <li>
-                <strong>Search ready</strong>
-                <span>SEO foundations included</span>
-            </li>
-        </ul>
-
         <section class="project-feature project-feature-jack" aria-labelledby="jack-project-title">
-            <a class="project-visual project-visual-jack" style="color:inherit;text-decoration:none" href="https://www.jackdunneandson.com/" aria-label="Visit Jack Dunne Menswear website">
-                <div class="project-browser" aria-label="Preview of the Jack Dunne Menswear website">
-                    <div class="project-browser-bar">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                        <p>jackdunneandson.com</p>
-                    </div>
-
-                    <div class="project-browser-screen jack-project-screen">
-                        <p class="project-site-brand">JACK DUNNE MENSWEAR · GOREY</p>
-                        <h3>Well Dressed<br>Since 1993.</h3>
-                        <p>Contemporary menswear, expert suiting and formal hire.</p>
-                        <span class="project-site-button">Explore menswear</span>
-                    </div>
-                </div>
-            </a>
+            <a class="project-visual project-visual-jack" style="color:inherit;text-decoration:none" href="https://www.jackdunneandson.com/" aria-label="Visit Jack Dunne Menswear website"><span class="ux-frame"><img src="/images/jack-dunne-homepage.jpg" alt="Jack Dunne Menswear homepage" width="1348" height="926" loading="lazy"></span></a>
 
             <div class="project-feature-copy">
                 <p class="section-label">Project 01 · Gorey</p>
@@ -204,23 +175,7 @@
         </section>
 
         <section class="project-feature project-feature-room" aria-labelledby="room-project-title">
-            <a class="project-visual project-visual-room" style="color:inherit;text-decoration:none" href="https://www.roomandgroom.com/" aria-label="Visit Room &amp; Groom website">
-                <div class="project-browser" aria-label="Preview of the Room and Groom website">
-                    <div class="project-browser-bar room-browser-bar">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                        <p>roomandgroom.com</p>
-                    </div>
-
-                    <div class="project-browser-screen room-project-screen">
-                        <p class="project-site-brand">HAPPY DOGS. HAPPIER PEOPLE.</p>
-                        <h3>Dog boarding,<br>daycare &amp; grooming.</h3>
-                        <p>Professional care in Ballygarrett, County Wexford.</p>
-                        <span class="project-site-button room-site-button">Enquire now</span>
-                    </div>
-                </div>
-            </a>
+            <a class="project-visual project-visual-room" style="color:inherit;text-decoration:none" href="https://www.roomandgroom.com/" aria-label="Visit Room &amp; Groom website"><span class="ux-frame"><img src="/images/room-and-groom-homepage.jpg" alt="Room &amp; Groom homepage" width="1348" height="926" loading="lazy"></span></a>
 
             <div class="project-feature-copy">
                 <p class="section-label">Project 02 · Ballygarrett</p>
@@ -266,6 +221,7 @@
                     >
                         Visit live website →
                     </a>
+                    <a href="/room-and-groom" class="secondary-button">Read the case study →</a>
                 </div>
             </div>
         </section>
@@ -337,7 +293,7 @@
                 practical view of what needs to change.
             </p>
 
-            <a href="/contact" class="primary-button">Start a project →</a>
+            <a href="/contact#enquiry" class="primary-button">Start a project →</a>
         </section>
     </main>
 
@@ -359,9 +315,10 @@
         </div>
 
         <nav class="footer-nav" aria-label="Footer navigation">
-            <a href="/work">Work</a>
             <a href="/services">Services</a>
-            <a href="/studio">Studio</a>
+            <a href="/work" aria-current="page">Work</a>
+            <a href="/pricing">Pricing</a>
+            <a href="/studio">About</a>
             <a href="/voucher-manager">Voucher Manager</a>
             <a href="/contact">Contact</a>
         </nav>
@@ -372,7 +329,7 @@
         </div>
     </footer>
 
-    <script src="js/main.js"></script>
+    <script src="js/main.js?v=20261217ux"></script>
 </body>
 
 </html>

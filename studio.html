@@ -96,7 +96,7 @@
 
     <link
         rel="stylesheet"
-        href="css/style.css?v=20260912"
+        href="css/style.css?v=20261217ux"
     >
 
 </head>
@@ -118,8 +118,8 @@
     >
 </a>
 
-        <button
-            class="menu-toggle"
+        <a class="ux-chat" href="https://wa.me/353879337974" aria-label="Message Alan on WhatsApp">WhatsApp</a>
+        <button aria-controls="site-nav" class="menu-toggle"
             type="button"
             aria-label="Open navigation"
             aria-expanded="false"
@@ -128,35 +128,13 @@
         </button>
 
 
-        <nav
-            class="main-nav"
-            aria-label="Main navigation"
-        >
-
-            <a href="/work">
-                Work
-            </a>
-
-            <a href="/services">
-                Services
-            </a>
-
-            <a href="/studio">
-                Studio
-            </a>
-
+        <nav class="main-nav" id="site-nav" aria-label="Main navigation">
+            <a href="/services">Services</a>
+            <a href="/work">Work</a>
+            <a href="/pricing">Pricing</a>
+            <a href="/studio" aria-current="page">About</a>
             <a href="/voucher-manager">Voucher Manager</a>
-            <a href="/contact">
-                Contact
-            </a>
-
-            <a
-                href="/contact"
-                class="nav-button"
-            >
-                Start a project →
-            </a>
-
+            <a href="/contact#enquiry" class="nav-button">Enquire →</a>
         </nav>
 
     </header>
@@ -369,7 +347,7 @@
                 <p>I’ve spent 25 years in hospitality, working in sales and marketing across Wicklow and Wexford. I’ve managed marketing budgets, planned campaigns and worked directly with customers from the first enquiry through to the booking.</p>
                 <p>When someone asks about a wedding venue, for example, they want to know how many guests it holds, what’s included and how to arrange a visit. Those are the questions I’d put at the heart of the page.</p>
                 <p>I hold a Diploma in Digital Marketing and a Diploma in Software Development. I use both when I plan how customers will find your site and build the pages they’ll use when they get there.</p>
-                <p>I’ll walk you through the <a href="/services">options and costs</a> before you commit. <a href="/contact">Tell me about your business</a>.</p>
+                <p>I’ll walk you through the <a href="/pricing">options and costs</a> before you commit. <a href="/contact#enquiry">Tell me about your business</a>.</p>
             </div>
 
         </section>
@@ -427,7 +405,7 @@
             </p>
 
             <a
-                href="/contact"
+                href="/contact#enquiry"
                 class="primary-button"
             >
                 Start a project →
@@ -467,16 +445,14 @@
     </div>
 
 
-    <nav
-        class="footer-nav"
-        aria-label="Footer navigation"
-    >
-        <a href="/work">Work</a>
-        <a href="/services">Services</a>
-        <a href="/studio">Studio</a>
-        <a href="/voucher-manager">Voucher Manager</a>
+    <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="/services">Services</a>
+            <a href="/work">Work</a>
+            <a href="/pricing">Pricing</a>
+            <a href="/studio" aria-current="page">About</a>
+            <a href="/voucher-manager">Voucher Manager</a>
             <a href="/contact">Contact</a>
-    </nav>
+        </nav>
 
 
     <div class="footer-legal">
@@ -487,7 +463,7 @@
 </footer>
 
 
-    <script src="js/main.js"></script>
+    <script src="js/main.js?v=20261217ux"></script>
 
 </body>
 

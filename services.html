@@ -96,44 +96,14 @@
 
     <link
         rel="stylesheet"
-        href="css/style.css?v=20260912"
+        href="css/style.css?v=20261217ux"
     >
 
-    <style>
-        .wh-jump, .wh-compare a { text-decoration: underline; text-underline-offset: .25em; }
-        .wh-jump { display:inline-block; margin: .7rem 1rem 0 0; }
-        .wh-compare { margin-top: 3.5rem; }
-        .wh-compare h3 { font: 500 clamp(2rem,4vw,3rem)/1.15 var(--serif); margin-bottom: 1.5rem; }
-        .wh-scroll { overflow-x:auto; }
-        .wh-scroll table { width:100%; min-width: 640px; border-collapse: separate; border-spacing: 0; table-layout:fixed; }
-        .wh-scroll th, .wh-scroll td { padding: 1rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--line); }
-        .wh-scroll tr > :first-child { position:sticky; left:0; width:20%; background:var(--cream); }
-        .wh-scroll tr > :nth-child(3) { background:#eee8de; }
-        .wh-scroll thead tr th:nth-child(n) { background:var(--black); color:var(--cream); }
-        .wh-scroll thead tr th:nth-child(3) { background:#83492e; }
-        .wh-compare h4 { font:500 1.65rem/1.2 var(--serif); }
-        .wh-compare p { margin-top: .9rem; }
-        #hosting-maintenance .pricing-card { min-height:0; }
-        .pricing-card li::before { content:"•"; }
-        #compare, #hosting-maintenance { scroll-margin-top: 6rem; }
-        .wh-packages { display:none; }
-        @media (max-width:800px) {
-            .wh-scroll { display:none; }
-            .wh-packages { display:block; }
-            .wh-packages details { background:var(--cream-light); border:1px solid var(--line); margin-bottom:.8rem; }
-            .wh-packages summary { cursor:pointer; display:flex; flex-wrap:wrap; align-items:center; gap:.65rem; padding:1rem; list-style:none; }
-            .wh-packages summary::-webkit-details-marker { display:none; }
-            .wh-packages summary span { font:500 1.4rem/1.25 var(--serif); margin-right:auto; }
-            .wh-packages summary b { font-size:.9rem; }
-            .wh-packages summary small { display:block; margin-top:.3rem; font:600 .72rem/1.4 var(--sans); color:#83492e; }
-            .wh-packages summary::after { content:"+"; font-size:1.35rem; }
-            .wh-packages details[open] summary { background:#eee8de; }
-            .wh-packages details[open] summary::after { content:"−"; }
-            .wh-packages dl > div { display:grid; grid-template-columns: 2fr 3fr; gap:.8rem; padding:.85rem 0; margin:0 1rem; border-bottom:1px solid var(--line); font-size:.94rem; overflow-wrap:anywhere; }
-            .wh-packages dt { font-weight:600; }
-            .wh-packages a { display:inline-block; padding:1rem; }
+    <script>
+        if (['#compare','#hosting-maintenance','#services-faq-heading'].includes(location.hash)) {
+            location.replace('/pricing' + location.search + location.hash);
         }
-    </style>
+    </script>
 </head>
 
 
@@ -158,8 +128,8 @@
         </a>
 
 
-        <button
-            class="menu-toggle"
+        <a class="ux-chat" href="https://wa.me/353879337974" aria-label="Message Alan on WhatsApp">WhatsApp</a>
+        <button aria-controls="site-nav" class="menu-toggle"
             type="button"
             aria-label="Open navigation"
             aria-expanded="false"
@@ -168,35 +138,13 @@
         </button>
 
 
-        <nav
-            class="main-nav"
-            aria-label="Main navigation"
-        >
-
-            <a href="/work">
-                Work
-            </a>
-
-            <a href="/services">
-                Services
-            </a>
-
-            <a href="/studio">
-                Studio
-            </a>
-
+        <nav class="main-nav" id="site-nav" aria-label="Main navigation">
+            <a href="/services" aria-current="page">Services</a>
+            <a href="/work">Work</a>
+            <a href="/pricing">Pricing</a>
+            <a href="/studio">About</a>
             <a href="/voucher-manager">Voucher Manager</a>
-            <a href="/contact">
-                Contact
-            </a>
-
-            <a
-                href="/contact"
-                class="nav-button"
-            >
-                Start a project →
-            </a>
-
+            <a href="/contact#enquiry" class="nav-button">Enquire →</a>
         </nav>
 
     </header>
@@ -208,683 +156,17 @@
     ====================================================== -->
 
     <main>
+        <section class="services-hero"><p class="eyebrow">Services</p><h1>Design, search &amp; <em>strategy.</em></h1><p class="services-hero-intro">Based in Arklow, we help businesses in Wicklow, Wexford and across Ireland launch a website, attract enquiries and support customers after the sale.</p><a class="ux-link" href="/pricing">See pricing →</a></section>
 
+        <section class="ux-detail" id="web-design"><div><p class="section-label">01 · Web design &amp; redesign</p><h2>A website built around your customers.</h2></div><div><p>We plan your pages around what people ask before they book, visit or buy. We can build from scratch or improve what you have.</p><p>Mobile layouts, enquiry forms, search setup and launch support.</p><a class="ux-link" href="/pricing#compare">Compare websites from €750 →</a></div></section>
 
-        <!-- =================================================
-             SERVICES HERO
-        ================================================== -->
+        <section class="ux-detail" id="seo"><div><p class="section-label">02 · Search engine optimisation</p><h2>Help local customers find you.</h2></div><div><p>We check what search engines can access and how well each page answers the questions people search for.</p><p>Technical checks, local search, page titles and a prioritised list of fixes.</p><a class="ux-link" href="/contact?package=audit#enquiry">Discuss an SEO audit from €250 →</a></div></section>
 
-        <section class="services-hero">
+        <section class="ux-detail" id="digital-strategy"><div><p class="section-label">03 · Digital strategy</p><h2>Decide where to spend your budget.</h2></div><div><p>We trace the steps from a customer’s first search to their enquiry, then look for gaps that could cost you business.</p><p>Competitor research, analytics and a practical plan for your next campaign.</p><a class="ux-link" href="/contact?package=strategy#enquiry">Discuss a strategy review from €300 →</a></div></section>
 
-            <p class="eyebrow">
-                What we do
-            </p>
+        <section class="ux-detail" id="support"><div><p class="section-label">04 · Hosting &amp; maintenance</p><h2>Keep your website up to date.</h2></div><div><p>Choose support for a site that rarely changes or a plan that includes regular edits and a monthly SEO review.</p><p>Hosting, uptime monitoring and routine maintenance on every plan.</p><a class="ux-link" href="/pricing#hosting-maintenance">Compare plans from €29 a month →</a></div></section>
 
-            <h1>
-                Digital work built<br>
-                around <em>business.</em>
-            </h1>
-
-            <p class="services-hero-intro">From a first website to a complete redesign, we plan, build and support websites for businesses in Gorey, Arklow and across the South East.</p>
-
-            <p class="services-hero-price">
-                Website builds from <strong>€750.</strong> Optional care from <strong>€29 per month.</strong><br>
-                <a class="wh-jump" href="#compare">Compare website packages ↓</a>
-                <a class="wh-jump" href="#hosting-maintenance">See care plans ↓</a>
-            </p>
-
-        </section>
-
-
-
-        <!-- =================================================
-             PRICING
-        ================================================== -->
-
-        <section class="pricing-section">
-
-            <div class="pricing-intro">
-
-                <p class="eyebrow">
-                    Pricing
-                </p>
-
-                <h2>Website packages<br>and starting prices.</h2>
-
-                <p>
-
-                    All websites are mobile-friendly and include launch support. Pay 50% to start and 50% on delivery.
-
-                </p>
-
-            </div>
-
-
-            <div class="pricing-grid">
-
-
-                <!-- STARTER -->
-
-                <article class="pricing-card">
-
-                    <p class="pricing-number">
-                        01
-                    </p>
-
-                    <h3>
-                        Starter Website
-                    </h3>
-
-                    <p class="pricing-price">
-                        From <strong>€750</strong>
-                    </p>
-
-                    <p class="pricing-summary">
-
-                        A mobile-friendly small-business website with clear
-                        services, straightforward navigation and an easy
-                        way for customers to enquire.
-
-                    </p>
-
-                    <ul>
-
-                        <li>
-                            Up to 5 core pages
-                        </li>
-
-                        <li>
-                            Responsive design
-                        </li>
-
-                        <li>
-                            Contact or enquiry form
-                        </li>
-
-                        <li>
-                            Basic SEO setup
-                        </li>
-
-                        <li>
-                            Mobile optimisation
-                        </li>
-
-                        <li>
-                            Launch support
-                        </li>
-
-                    </ul>
-
-                    <a
-                        href="/contact"
-                        class="pricing-link"
-                    >
-                        Discuss a starter site →
-                    </a>
-
-                </article>
-
-
-
-                <!-- BUSINESS -->
-
-                <article class="pricing-card pricing-card-featured">
-
-                    <p class="pricing-label">
-                        Recommended
-                    </p>
-
-                    <p class="pricing-number">
-                        02
-                    </p>
-
-                    <h3>
-                        Business Website
-                    </h3>
-
-                    <p class="pricing-price">
-                        From <strong>€1,250</strong>
-                    </p>
-
-                    <p class="pricing-summary">
-
-                        For businesses with several services that need their own pages, booking links and analytics.
-
-                    </p>
-
-                    <ul>
-
-                        <li>
-                            Larger site structure
-                        </li>
-
-                        <li>Page planning around customer needs</li>
-
-                        <li>
-                            Responsive custom design
-                        </li>
-
-                        <li>
-                            On-page SEO foundations
-                        </li>
-
-                        <li>
-                            Analytics setup
-                        </li>
-
-                        <li>Clear booking and enquiry links</li>
-
-                    </ul>
-
-                    <a
-                        href="/contact"
-                        class="pricing-link"
-                    >
-                        Discuss a business site →
-                    </a>
-
-                </article>
-
-
-
-                <!-- BESPOKE -->
-
-                <article class="pricing-card">
-
-                    <p class="pricing-number">
-                        03
-                    </p>
-
-                    <h3>
-                        Bespoke Website
-                    </h3>
-
-                    <p class="pricing-price">
-                        From <strong>€1,750</strong>
-                    </p>
-
-                    <p class="pricing-summary">
-
-                        For more complex projects requiring a tailored
-                        approach, advanced structure or additional
-                        functionality.
-
-                    </p>
-
-                    <ul>
-
-                        <li>
-                            Bespoke project scope
-                        </li>
-
-                        <li>
-                            Detailed digital strategy
-                        </li>
-
-                        <li>Tailored booking or enquiry steps</li>
-
-                        <li>
-                            Advanced functionality
-                        </li>
-
-                        <li>
-                            Integrations where required
-                        </li>
-
-                        <li>
-                            Enhanced SEO structure
-                        </li>
-
-                    </ul>
-
-                    <a
-                        href="/contact"
-                        class="pricing-link"
-                    >
-                        Discuss a bespoke project →
-                    </a>
-
-                </article>
-
-
-            </div>
-
-
-            <div class="wh-compare" id="compare">
-                <h3 id="compare-title">Compare website packages</h3>
-                <div class="wh-packages">
-                    <details>
-                        <summary><span>Starter</span><b>From €750</b></summary>
-                        <dl>
-                            <div><dt>Pages</dt><dd>Up to 5 core pages</dd></div>
-                            <div><dt>Enquiries</dt><dd>Contact form</dd></div>
-                            <div><dt>Search visibility</dt><dd>Basic SEO setup</dd></div>
-                            <div><dt>Analytics</dt><dd>On request</dd></div>
-                            <div><dt>Integrations</dt><dd>Not included</dd></div>
-                        </dl>
-                        <a href="/contact">Discuss Starter →</a>
-                    </details>
-                    <details open>
-                        <summary><span>Business<small>Recommended</small></span><b>From €1,250</b></summary>
-                        <dl>
-                            <div><dt>Pages</dt><dd>Dedicated pages for each key service</dd></div>
-                            <div><dt>Enquiries</dt><dd>Enquiry forms and booking links</dd></div>
-                            <div><dt>Search visibility</dt><dd>On-page SEO for key services</dd></div>
-                            <div><dt>Analytics</dt><dd>Setup included</dd></div>
-                            <div><dt>Integrations</dt><dd>Links to existing tools</dd></div>
-                        </dl>
-                        <a href="/contact">Discuss Business →</a>
-                    </details>
-                    <details>
-                        <summary><span>Bespoke</span><b>From €1,750</b></summary>
-                        <dl>
-                            <div><dt>Pages</dt><dd>Custom structure agreed with you</dd></div>
-                            <div><dt>Enquiries</dt><dd>Custom booking or enquiry process</dd></div>
-                            <div><dt>Search visibility</dt><dd>SEO across a more complex site</dd></div>
-                            <div><dt>Analytics</dt><dd>Agreed around your goals</dd></div>
-                            <div><dt>Integrations</dt><dd>Custom integrations as quoted</dd></div>
-                        </dl>
-                        <a href="/contact">Discuss Bespoke →</a>
-                    </details>
-                </div>
-                <div class="wh-scroll" tabindex="0" role="region" aria-labelledby="compare-title">
-                    <table aria-labelledby="compare-title">
-                        <thead><tr><th scope="col">Website</th><th scope="col">Starter</th><th scope="col">Business</th><th scope="col">Bespoke</th></tr></thead>
-                        <tbody>
-                            <tr><th scope="row">Starting price</th><td>€750</td><td>€1,250</td><td>€1,750</td></tr>
-                            <tr><th scope="row">Pages</th><td>Up to 5 core pages</td><td>Dedicated pages for each key service</td><td>Custom structure agreed with you</td></tr>
-                            <tr><th scope="row">Enquiries</th><td>Contact form</td><td>Enquiry forms and booking links</td><td>Custom booking or enquiry process</td></tr>
-                            <tr><th scope="row">Search visibility</th><td>Basic SEO setup</td><td>On-page SEO for key services</td><td>SEO across a more complex site</td></tr>
-                            <tr><th scope="row">Analytics</th><td>On request</td><td>Setup included</td><td>Agreed around your goals</td></tr>
-                            <tr><th scope="row">Integrations</th><td>Not included</td><td>Links to existing tools</td><td>Custom integrations as quoted</td></tr>
-                        </tbody>
-                    </table>
-                </div>
-                <div class="pricing-note">
-                    <div><h4>Payment and handover</h4>
-                        <p><strong>50% deposit, 50% on delivery.</strong> For a €1,250 website, that’s €625 to start and €625 on delivery. We agree the full quote before work begins.</p>
-                        <p>You keep ownership of the content you supply. Your quote sets out ownership of the finished site, the files and account access you receive, and any third-party licences.</p>
-                    </div>
-                    <div><h4>Ongoing costs</h4>
-                        <p>Website prices cover the build. You can arrange your own hosting or choose an <a href="#hosting-maintenance">optional care plan</a> with hosting included.</p>
-                        <p>We list any separate charges for domain renewals, email, paid software or other services in your quote so you can budget for the year ahead.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="pricing-services">
-
-                <article>
-
-                    <p class="section-label">
-                        SEO
-                    </p>
-
-                    <h3>
-                        SEO Audit &amp; Optimisation
-                    </h3>
-
-                    <p class="pricing-small-price">
-                        From €250
-                    </p>
-
-                    <p>
-
-                        Practical SEO support focused on identifying
-                        problems, improving structure and helping the
-                        right customers find your business.
-
-                    </p>
-
-                </article>
-
-
-                <article>
-
-                    <p class="section-label">
-                        Digital Strategy
-                    </p>
-
-                    <h3>
-                        Digital Strategy Review
-                    </h3>
-
-                    <p class="pricing-small-price">
-                        From €300
-                    </p>
-
-                    <p>
-
-                        A focused review of your digital presence,
-                        competitors, customer journey and opportunities
-                        for improvement.
-
-                    </p>
-
-                </article>
-
-            </div>
-
-
-            
-
-        </section>
-
-
-
-        <!-- =================================================
-             WEB DESIGN
-        ================================================== -->
-
-        <section
-            class="service-detail"
-            id="web-design"
-        >
-
-            <div class="service-detail-number">
-                01
-            </div>
-
-
-            <div class="service-detail-title">
-
-                <p class="section-label">
-                    Web Design
-                </p>
-
-                <h2>
-                    Websites designed<br>
-                    to work harder.
-                </h2>
-
-            </div>
-
-
-            <div class="service-detail-copy">
-
-                <p>
-
-                    A website should do more than look good.
-                    It should explain your business clearly,
-                    build confidence quickly and make it easy
-                    for the right customer to take the next step.
-
-                </p>
-
-                <p>
-
-                    WHELHAUS designs and builds responsive websites for
-                    businesses in Gorey, Arklow and across the South East.
-                    That includes new small-business websites and redesigns
-                    of existing sites that no longer reflect the business.
-                    We focus on clear navigation, mobile usability, fast
-                    loading and straightforward ways to make an enquiry.
-
-                </p>
-
-
-                <h3>
-                    What can be included
-                </h3>
-
-
-                <ul>
-
-                    <li>
-                        Website strategy and structure
-                    </li>
-
-                    <li>
-                        Custom page design
-                    </li>
-
-                    <li>
-                        Responsive mobile development
-                    </li>
-
-                    <li>Prominent booking and enquiry links</li>
-
-                    <li>
-                        Contact and enquiry forms
-                    </li>
-
-                    <li>
-                        Google Analytics setup
-                    </li>
-
-                    <li>
-                        Technical SEO foundations
-                    </li>
-
-                    <li>
-                        Launch support
-                    </li>
-
-                </ul>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =================================================
-             SEO
-        ================================================== -->
-
-        <section
-            class="service-detail service-detail-alt"
-            id="seo"
-        >
-
-            <div class="service-detail-number">
-                02
-            </div>
-
-
-            <div class="service-detail-title">
-
-                <p class="section-label">
-                    SEO
-                </p>
-
-                <h2>
-                    Being online isn't enough.<br>
-                    You need to be <em>found.</em>
-                </h2>
-
-            </div>
-
-
-            <div class="service-detail-copy">
-
-                <p>We review how people search for your services and which pages they reach.</p>
-
-                <p>Then we improve the content, page titles and technical details that help search engines understand your business.</p>
-
-
-                <h3>
-                    SEO support can include
-                </h3>
-
-
-                <ul>
-
-                    <li>
-                        SEO website audits
-                    </li>
-
-                    <li>
-                        Keyword and search intent research
-                    </li>
-
-                    <li>
-                        On-page optimisation
-                    </li>
-
-                    <li>
-                        Page titles and meta descriptions
-                    </li>
-
-                    <li>
-                        Local SEO
-                    </li>
-
-                    <li>
-                        Google Business Profile optimisation
-                    </li>
-
-                    <li>
-                        Technical SEO improvements
-                    </li>
-
-                    <li>
-                        Content recommendations
-                    </li>
-
-                </ul>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =================================================
-             DIGITAL STRATEGY
-        ================================================== -->
-
-        <section
-            class="service-detail"
-            id="digital-strategy"
-        >
-
-            <div class="service-detail-number">
-                03
-            </div>
-
-
-            <div class="service-detail-title">
-
-                <p class="section-label">
-                    Digital Strategy
-                </p>
-
-                <h2>
-                    Less noise.<br>
-                    Better decisions.
-                </h2>
-
-            </div>
-
-
-            <div class="service-detail-copy">
-
-                <p>
-
-                    Digital activity should support a business objective.
-                    If it doesn't, it is probably just noise.
-
-                </p>
-
-                <p>
-
-                    WHELHAUS helps businesses look at the full customer
-                    journey and decide where websites, search, content
-                    and digital marketing can actually make a commercial
-                    difference.
-
-                </p>
-
-
-                <h3>
-                    Strategy work can include
-                </h3>
-
-
-                <ul>
-
-                    <li>
-                        Digital presence reviews
-                    </li>
-
-                    <li>
-                        Competitor analysis
-                    </li>
-
-                    <li>
-                        Website conversion reviews
-                    </li>
-
-                    <li>
-                        Customer journey mapping
-                    </li>
-
-                    <li>
-                        Lead generation strategy
-                    </li>
-
-                    <li>
-                        Digital campaign planning
-                    </li>
-
-                    <li>
-                        Measurement and analytics
-                    </li>
-
-                    <li>
-                        Practical digital roadmaps
-                    </li>
-
-                </ul>
-
-            </div>
-
-        </section>
-
-
-
-        <section class="pricing-section" id="hosting-maintenance" aria-labelledby="care-heading">
-            <div class="pricing-intro">
-                <p class="eyebrow">Hosting &amp; maintenance</p>
-                <h2 id="care-heading">Monthly website care.</h2>
-                <p>Every plan includes hosting, uptime monitoring and routine website maintenance. Choose how much help you need with content and search visibility. All plans are optional.</p>
-            </div>
-            <div class="pricing-grid">
-                <article class="pricing-card">
-                    <p class="pricing-number">01</p>
-                    <h3>Essential</h3>
-                    <p class="pricing-price"><strong>€29</strong> per month</p>
-                    <p class="pricing-summary">For a site that rarely changes.</p>
-                    <ul><li>Hosting, monitoring and maintenance</li><li>Content changes quoted separately</li></ul>
-                    <a class="pricing-link" href="/contact?care=essential">Ask about Essential →</a>
-                </article>
-                <article class="pricing-card">
-                    <p class="pricing-number">02</p>
-                    <h3>Professional</h3>
-                    <p class="pricing-price"><strong>€59</strong> per month</p>
-                    <p class="pricing-summary">For regular changes to prices, photos or opening hours.</p>
-                    <ul><li>Hosting, monitoring and maintenance</li><li>Up to 30 minutes of content edits per month</li></ul>
-                    <a class="pricing-link" href="/contact?care=professional">Ask about Professional →</a>
-                </article>
-                <article class="pricing-card">
-                    <p class="pricing-number">03</p>
-                    <h3>Growth</h3>
-                    <p class="pricing-price"><strong>€149</strong> per month</p>
-                    <p class="pricing-summary">For businesses that want to track search performance and act on it.</p>
-                    <ul><li>Hosting, monitoring and maintenance</li><li>Up to 60 minutes of content edits per month</li><li>Monthly SEO review and performance report</li></ul>
-                    <a class="pricing-link" href="/contact?care=growth">Ask about Growth →</a>
-                </article>
-            </div>
-            <div class="pricing-note">
-                <p><strong>What counts as an edit?</strong> Updating existing text, swapping photos or changing prices. The allowance is the total editing time per month, not per request.</p>
-                <p><strong>Need more time?</strong> We quote for extra edits, new pages, features and SEO work beyond the review before doing the work.</p>
-            </div>
-        </section>
-
-        <!-- =================================================
-             PROCESS
-        ================================================== -->
+        <section class="ux-detail" id="vouchers"><div><p class="section-label">05 · Voucher Manager</p><h2>Manage gift vouchers in one place.</h2></div><div><p>Explore branded online voucher sales, digital delivery and redemption in store. We check compatibility with your till before proposing an integration.</p><p>For independent retailers, salons and hospitality teams.</p><a class="ux-link" href="/voucher-manager">Explore Voucher Manager →</a></div></section>
 
         <section class="process-section">
 
@@ -982,85 +264,6 @@
 
         </section>
 
-
-
-        <!-- =================================================
-             FREQUENTLY ASKED QUESTIONS
-        ================================================== -->
-
-        <section class="pricing-section" aria-labelledby="services-faq-heading">
-
-            <div class="pricing-intro">
-                <p class="eyebrow">Frequently asked questions</p>
-                <h2 id="services-faq-heading">Good questions.<br>Clear answers.</h2>
-                <p>Practical answers before you start a website or SEO project.</p>
-            </div>
-
-            <div class="pricing-services">
-                <article>
-                    <h3>How much does a small-business website cost?</h3>
-                    <p>Starter websites begin at €750. Business websites start
-                    at €1,250 and bespoke projects at €1,750. Your quotation
-                    depends on the number of pages, content, features and
-                    integrations required. We agree the scope and price before
-                    work begins.</p>
-                </article>
-
-                <article>
-                    <h3>How long does a website take to build?</h3>
-                    <p>It depends on the size of the site, how much content
-                    is ready and whether any special functionality is needed.
-                    We'll agree a realistic timeline during planning rather
-                    than promise the same turnaround for every project.</p>
-                </article>
-
-                <article>
-                    <h3>Can you redesign my existing website?</h3>
-                    <p>Yes. We can review what works, what needs improving
-                    and whether a focused refresh or a complete rebuild
-                    makes better commercial sense. See our
-                    <a href="/jack-dunne">Jack Dunne Menswear website project</a>
-                    for an example of our work.</p>
-                </article>
-
-                <article>
-                    <h3>Do you work outside Gorey and Arklow?</h3>
-                    <p>Yes. WHELHAUS works with businesses in Gorey, Arklow,
-                    across Wicklow and Wexford, and throughout the South East.
-                    <a href="/contact">Tell us about your project</a>
-                    and we'll discuss what you need.</p>
-                </article>
-            </div>
-
-        </section>
-
-
-
-        <!-- LOCAL WEB DESIGN -->
-        <section class="pricing-section" aria-labelledby="local-web-design-heading">
-            <div class="pricing-intro">
-                <p class="eyebrow">Local web design</p>
-                <h2 id="local-web-design-heading">Websites for businesses<br>in Arklow and Gorey.</h2>
-                <p>Based in the South East, WHELHAUS creates clear, mobile-friendly websites and practical SEO foundations for local businesses. Explore how we can help in your area.</p>
-            </div>
-            <div class="pricing-services">
-                <article>
-                    <h3>Web Design Arklow</h3>
-                    <p>Website design, redesigns and SEO for businesses in Arklow and across County Wicklow.</p>
-                    <p><a href="/web-design-arklow">Explore web design in Arklow →</a></p>
-                </article>
-                <article>
-                    <h3>Web Design Gorey</h3>
-                    <p>Explore the Jack Dunne Menswear project and our approach to web design in Gorey.</p>
-                    <p><a href="/web-design-gorey">Explore web design in Gorey →</a></p>
-                </article>
-            </div>
-        </section>
-
-        <!-- =================================================
-             CTA
-        ================================================== -->
-
         <section class="services-cta">
 
             <p class="section-label">
@@ -1077,15 +280,13 @@
 
 
             <a
-                href="/contact"
+                href="/contact#enquiry"
                 class="primary-button"
             >
                 Tell us about your project →
             </a>
 
         </section>
-
-
     </main>
 
 
@@ -1117,26 +318,13 @@
         </div>
 
 
-        <nav
-            class="footer-nav"
-            aria-label="Footer navigation"
-        >
-            <a href="/work">
-                Work
-            </a>
-
-            <a href="/services">
-                Services
-            </a>
-
-            <a href="/studio">
-                Studio
-            </a>
-
+        <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="/services" aria-current="page">Services</a>
+            <a href="/work">Work</a>
+            <a href="/pricing">Pricing</a>
+            <a href="/studio">About</a>
             <a href="/voucher-manager">Voucher Manager</a>
-            <a href="/contact">
-                Contact
-            </a>
+            <a href="/contact">Contact</a>
         </nav>
 
 
@@ -1155,7 +343,7 @@
     </footer>
 
 
-    <script src="js/main.js"></script>
+    <script src="js/main.js?v=20261217ux"></script>
 
 </body>
 

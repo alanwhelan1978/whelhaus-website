@@ -3382,3 +3382,93 @@ p:not(.section-label):not(.work-meta) {
         font-size: 0.86rem;
     }
 }
+
+/* Navigation, compact layouts and portfolio */
+html {scroll-padding-top:86px}
+.site-header {position:sticky;top:0;min-height:76px;padding:6px 5%;background:var(--cream)}
+.site-header .header-logo {width:130px}
+.main-nav {gap:clamp(18px,2.1vw,32px)}
+.main-nav a[aria-current="page"]:not(.nav-button),.site-header .main-nav a:hover {opacity:1;text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--copper)}
+.footer-nav {flex-wrap:wrap;gap:14px 22px}
+.site-footer {gap:26px}
+.ux-chat {display:none}
+a:focus-visible,button:focus-visible,summary:focus-visible,.form-group :is(input,textarea,select):focus-visible {outline:3px solid #ba653d;outline-offset:4px;box-shadow:0 0 0 4px var(--cream)}
+.form-group :is(input,select,textarea):focus-visible {outline-color:#ffc9a9;box-shadow:none}
+.form-group,.project-form,.project-form-intro,.project-form-section>*,.project-feature-copy {min-width:0}
+.form-group :is(input,select,textarea) {min-width:0;text-overflow:ellipsis}
+.voucher-questions {border:none;min-width:0}
+.voucher-questions legend {color:var(--cream)}
+.voucher-questions .form-group {margin-top:1.25rem}
+.ux-link,.ux-local a,.ux-proof a {display:inline-block;text-decoration:underline;text-underline-offset:5px}
+.ux-link {margin-top:1.25rem;font-weight:600}
+.ux-link:hover,.ux-local a:hover {color:var(--copper)}
+.ux-proof {list-style:none;display:grid;grid-template-columns:repeat(4,1fr);align-items:center;background:var(--black);color:var(--cream);padding:22px 4%;font-size:.94rem;text-align:center}
+.ux-proof li {padding:4px 10px}
+.ux-proof li+li {border-left:1px solid #ffffff40}
+.ux-showcase {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:var(--cream-light)}
+.ux-showcase article {display:flex;flex-direction:column}
+.ux-showcase article+article {border-left:1px solid var(--line)}
+.ux-preview,.project-visual,.case-hero-visual {display:grid;grid-template-columns:minmax(0,1fr);place-items:center;padding:9%;background:#23211f;min-height:0}
+.ux-showcase article+article .ux-preview,.project-visual-room {background:#173832}
+.ux-frame {display:block;min-width:0;max-width:100%;border:6px solid #141414;border-radius:12px;overflow:hidden;box-shadow:0 16px 38px #0005}
+.ux-frame img {width:100%;height:auto}
+.ux-preview:hover .ux-frame,.project-visual:hover .ux-frame {outline:2px solid var(--cream);outline-offset:3px}
+.ux-showcase .work-content {padding:clamp(28px,4vw,62px) 8%;flex:1;justify-content:start}
+.ux-showcase .work-content h2 {font-size:clamp(1.7rem,4vw,4rem)}
+.ux-showcase .work-content>a {margin-top:auto;padding-top:1.2rem}
+.ux-detail,.ux-local,.ux-faq {padding:clamp(38px,5vw,74px) 7%;border-bottom:1px solid var(--line)}
+.ux-detail {display:grid;grid-template-columns:1fr 1fr;gap:7%}
+.ux-detail:nth-of-type(even) {background:var(--cream-light)}
+.ux-detail h2,.ux-local h2,.ux-faq h2 {font:500 clamp(2.1rem,3.8vw,3.8rem)/1.08 var(--serif);letter-spacing:-.03em}
+.ux-detail p+p {margin-top:1rem;color:#514d46}
+.ux-local {display:flex;align-items:center;flex-wrap:wrap;gap:1.8rem}
+.ux-local h2 {margin-right:auto}
+.ux-faq h2 {margin-bottom:1.5rem}
+.ux-faq details {border-top:1px solid var(--line)}
+.ux-faq summary {cursor:pointer;padding:1.1rem 0;font-weight:600}
+.ux-faq p {max-width:72ch;padding-bottom:1.4rem}
+.ux-faq a {text-decoration:underline}
+.services-hero,.work-hero,.contact-hero,.pricing-section,.service-detail,.process-section,.contact,.project-form-section,.contact-note,.studio-belief,.case-overview,.case-columns,.approach,.services-cta,.work-cta,.studio-cta,.case-next,.work-principles,.work-local-links {padding-block:clamp(42px,5vw,72px)}
+.services-hero h1,.contact-hero h1,.work-hero h1,.ux-prices h1 {font:500 clamp(2.6rem,5.1vw,5.4rem)/1.05 var(--serif);letter-spacing:-.035em}
+.pricing-intro {margin-bottom:32px}
+.pricing-card {min-height:0;padding:clamp(23px,2.6vw,42px)}
+.pricing-card li {padding-block:8px}
+.pricing-card h3 {margin-top:14px}
+.pricing-services {margin-top:26px}
+#compare,#hosting-maintenance,#website-review,#enquiry {scroll-margin-top:0 !important}
+.contact-options article {min-height:0;padding-block:38px}
+.project-feature,.studio-hero,.case-hero,.approach {min-height:0}
+.project-feature-copy,.case-hero-copy,.studio-hero-copy {padding-block:clamp(42px,5vw,72px)}
+@media(max-width:950px){
+    .site-header {padding:5px 5%;min-height:68px;gap:10px}
+    .site-header .header-logo {width:112px}
+    .site-header .brand-logo {margin-right:auto}
+    .site-header .menu-toggle {margin:0;padding:12px 3px;min-height:44px}
+    .ux-chat {display:inline-flex;align-items:center;min-height:44px;font-size:.85rem;text-decoration:underline;text-underline-offset:4px}
+    .main-nav.active {top:100%;padding:10px 6% 20px;gap:0;align-items:stretch;max-height:calc(100dvh - 70px);overflow:auto;box-shadow:0 12px 20px #0001}
+    .main-nav.active a {padding:12px 0}
+    .main-nav.active .nav-button {margin-top:8px;text-align:center}
+    .ux-proof {grid-template-columns:1fr 1fr;gap:12px 0;font-size:.86rem}
+    .ux-proof li:nth-child(3) {border:none}
+    .ux-detail {grid-template-columns:1fr;gap:22px}
+    .project-form-section,.contact-hero {gap:26px}
+    .ux-showcase {grid-template-columns:1fr}
+    .ux-showcase .work-content h2 {font-size:min(10vw,3.25rem)}
+    .ux-showcase article+article {border:0}
+    .ux-preview,.project-visual,.case-hero-visual {padding:7%}
+    .ux-local {flex-direction:column;align-items:flex-start;gap:18px}
+    .hero-image {min-height:clamp(250px,58vw,420px)}
+    .hero-content {min-height:0;padding-block:42px}
+    .studio-hero-image {min-height:340px}
+    .project-form-intro h2 {font-size:clamp(2rem,7.5vw,3.3rem);overflow-wrap:anywhere}
+}
+@media(max-width:600px){
+    .hero h1 {font-size:clamp(2.5rem,11.3vw,3.55rem)}
+    .case-hero-copy h1,.studio-hero h1 {font-size:clamp(2.5rem,10vw,3.5rem)}
+    .pricing-intro h2,.contact h2,.approach h2 {font-size:clamp(2.1rem,9vw,3rem)}
+    .ux-proof {padding-inline:2%}
+    .ux-proof li {padding-inline:6px}
+    .pricing-services article {padding:26px 7%}
+    .primary-button {max-width:100%;white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
